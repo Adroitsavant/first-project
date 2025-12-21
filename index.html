@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechBrand</title>
+ <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"  />
+    
+</head>
+
+<body>
+  <div class="content">
+  <header class="">
+    <div>
+    <h1>TechBrand</h1>
+    </div>
+    <nav >
+      <div class="hamster"></div>
+      <div class="hamster"></div>
+      <div class="hamster"></div>
+    </nav>
+    <div class="navigation">
+      <ul>
+    
+        <li><a href="#Home">Home</a></li>
+        <li><a href="#About">About</a></li>
+        <li><a href="#Service">Service</a></li>
+        <li><a href="#Contact">Contact</a></li>
+        
+      </ul>
+    </div>
+  </header>
+<section id="Home">
+  
+
+  
+  <div>
+   <h1>
+     Innovate. Build. Transform.
+   </h1>
+   <p> We power your future with advanced tech solutions</p>
+   <button type="submit">Get Started</button>
+   </div>
+   
+     <div>
+  <img src="tech.jpg" alt=""/>
+  </div>
+   
+</section>
+
+    <div class="page2">
+      <section id="About">
+        <h2>About Us</h2>
+        <p>We specialise in cutting-edge software development, web design and digital solutions tailored to your business needs</p>
+      </section>
+      
+      <section id="Services">
+        <h2>Our Services</h2>
+        <ul>
+          <li>Web development</li>
+          <li>UI/UX Design</li>
+          <li>Mobile Apps</li>
+          <li>Cloud integration</li>
+          
+        </ul>
+        </div>
+      </section>
+      
+      <form action="mailto: savantadroit@gmail.com" method="post"  id="Contact">
+         <fieldset class="">
+           <legend>Contact Us</legend>
+           <div class="input">
+           <input type="text" name="name" id="name" value="Your Name">
+           
+           <input name="email" id="email" value="Your email" />
+             </div>
+           <textarea name="" id="" cols="30" rows="5" placeholder="Your Message"></textarea>
+            <button type="submit">Submit</button>
+         </fieldset>
+        
+      </form>
+      
+      <footer>
+        <p> © 2025 <b>TechBrand.</b> All rights reserved</p>
+      </footer>
+      
+    </div>
+
+    </div>
+</body>
+<script>
+
+document.querySelector(".hamster").onclick = toggleDropdown;
+  function toggleDropdown() {
+    let dropdown = document.querySelector(".navigation");
+    dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
+  }
+</script>
+</html>
